@@ -1,33 +1,24 @@
 {
-  "name": "endor-labs",
-  "displayName": "Endor Labs",
   "description": "Scan dependencies, secrets, and code with Endor Labs, check package risk, and run AI security reviews",
-  "shortDescription": "Dependency, secret and code scanning",
-  "logo": "logo.png",
-  "setup": {
-    "notice": "Endor Labs Developer Edition is not supported with Devin; use an Enterprise namespace. The security_review tool also needs AI security code review enabled for the namespace and MCP_ENDOR_SCAN_PATH set to the absolute repository path."
-  },
+  "displayName": "Endor Labs",
   "homepage": "https://www.endorlabs.com",
-  "repository": "https://docs.endorlabs.com/setup-deployment/mcp/devin",
   "keywords": [
     "Security",
     "SAST"
   ],
+  "logo": "logo.png",
   "mcpServers": {
     "endor-cli-tools": {
-      "command": "npx",
       "args": [
         "-y",
         "endorctl",
         "ai-tools",
-        "mcp-server",
-        "-n",
-        "${ENDOR_NAMESPACE}",
-        "--api-key",
-        "${ENDOR_API_CREDENTIALS_KEY}",
-        "--api-secret",
-        "${ENDOR_API_CREDENTIALS_SECRET}"
-      ]
+        "mcp-server"
+      ],
+      "command": "npx"
     }
-  }
+  },
+  "name": "endor-labs",
+  "repository": "https://github.com/endorlabs/ai-plugins",
+  "shortDescription": "Dependency, secret and code scanning"
 }

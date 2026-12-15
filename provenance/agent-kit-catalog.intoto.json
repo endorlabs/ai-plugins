@@ -339,7 +339,7 @@
         ],
         "name": "endor-labs-agent-kit",
         "path": "plugins/antigravity/endor-labs-agent-kit",
-        "version": "2.2.4"
+        "version": "2.2.1"
       },
       {
         "distribution_channel": "repository",
@@ -379,7 +379,7 @@
         ],
         "name": "endor-labs-agent-kit",
         "path": "plugins/claude/endor-labs-agent-kit",
-        "version": "2.2.4"
+        "version": "2.2.1"
       },
       {
         "distribution_channel": "official-directory",
@@ -399,7 +399,7 @@
         ],
         "name": "endor-labs-agent-kit",
         "path": "plugins/codex-directory/endor-labs-agent-kit",
-        "version": "2.2.4"
+        "version": "2.2.1"
       },
       {
         "distribution_channel": "repository",
@@ -419,7 +419,7 @@
         ],
         "name": "endor-labs-agent-kit",
         "path": "plugins/codex/endor-labs-agent-kit",
-        "version": "2.2.4"
+        "version": "2.2.1"
       },
       {
         "distribution_channel": "repository",
@@ -439,7 +439,7 @@
         ],
         "name": "endorlabs",
         "path": ".",
-        "version": "2.2.4"
+        "version": "2.2.1"
       },
       {
         "distribution_channel": "repository",
@@ -459,7 +459,15 @@
         ],
         "name": "endor-labs-agent-kit-cursor-sdk",
         "path": "cursor-sdk",
-        "version": "2.2.4"
+        "version": "2.2.1"
+      },
+      {
+        "distribution_channel": "repository",
+        "host": "devin",
+        "included_agents": [],
+        "name": "endor-labs",
+        "path": "plugins/devin/endor-labs",
+        "version": "2.2.1"
       },
       {
         "distribution_channel": "repository",
@@ -479,7 +487,7 @@
         ],
         "name": "endor-labs-agent-kit",
         "path": "plugins/gemini/endor-labs-agent-kit",
-        "version": "2.2.4"
+        "version": "2.2.1"
       }
     ]
   },
@@ -487,7 +495,7 @@
   "subject": [
     {
       "digest": {
-        "sha256": "3bafc258b14b280761b077f57c437cdcd2ba80cd18828761b8727b5b3abc9fd3"
+        "sha256": "bef7c3c2448c7288d792a0f5fe6d582d74e9ddd70d0497378cc0bdfcde0775c6"
       },
       "name": "manifest.json"
     }

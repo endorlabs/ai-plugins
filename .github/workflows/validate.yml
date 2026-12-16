@@ -38,6 +38,45 @@ jobs:
             python3 scripts/quick_validate.py "$skill"
           done
 
+      - name: Validate Devin plugin package
+        run: |
+          python3 -m json.tool plugins/devin/endor-labs/.devin-plugin/plugin.json >/dev/null
+          python3 - <<'PY'
+          import re
+          import sys
+          from pathlib import Path
+
+          import yaml
+
+          allowed = {
+              "name",
+              "description",
+              "license",
+              "allowed-tools",
+              "metadata",
+              "compatibility",
+              "triggers",
+          }
+          for skill in sorted(Path("plugins/devin/endor-labs/skills").glob("*/SKILL.md")):
+              text = skill.read_text(encoding="utf-8")
+              match = re.match(r"^---\n(.*?)\n---", text, re.DOTALL)
+              if not match:
+                  sys.exit(f"{skill}: missing YAML frontmatter")
+              frontmatter = yaml.safe_load(match.group(1))
+              if not isinstance(frontmatter, dict):
+                  sys.exit(f"{skill}: frontmatter must be a mapping")
+              unexpected = sorted(set(frontmatter) - allowed)
+              if unexpected:
+                  sys.exit(f"{skill}: unexpected frontmatter keys: {unexpected}")
+              for required in ("name", "description", "triggers"):
+                  if required not in frontmatter:
+                      sys.exit(f"{skill}: missing {required}")
+              triggers = frontmatter.get("triggers")
+              if not isinstance(triggers, list) or "model" not in triggers:
+                  sys.exit(f"{skill}: triggers must include model")
+          print("Devin skill frontmatter ok")
+          PY
+
       - name: Validate JSON metadata
         run: |
           python3 -m json.tool .claude-plugin/marketplace.json >/dev/null

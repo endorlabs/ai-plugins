@@ -1,5 +1,5 @@
 {
+  "kind": "endor.agent-kit-source/v1",
   "agent_kit_repository": "endorlabs/endor-labs-agent-kit",
-  "agent_kit_sha": "49816f04c3de749b7f0856ec027658351ceef52a",
-  "kind": "endor.agent-kit-source/v1"
+  "agent_kit_sha": "a3b3883d351e9ba230b4612af52ca5a99e28d103"
 }

@@ -24,6 +24,12 @@
         "source_recipe": "source/agents/configuration-automation/recipe.yaml"
       },
       {
+        "bundles": 1,
+        "host": "claude-code",
+        "id": "continuous-pentesting",
+        "source_recipe": "source/agents/continuous-pentesting/recipe.yaml"
+      },
+      {
         "bundles": 2,
         "host": "claude-code",
         "id": "dependency-reviewer",
@@ -140,6 +146,12 @@
       {
         "bundles": 1,
         "host": "codex",
+        "id": "continuous-pentesting",
+        "source_recipe": "source/agents/continuous-pentesting/recipe.yaml"
+      },
+      {
+        "bundles": 1,
+        "host": "codex",
         "id": "dependency-reviewer",
         "source_recipe": "source/agents/dependency-reviewer/recipe.yaml"
       },
@@ -206,6 +218,12 @@
       {
         "bundles": 1,
         "host": "gemini",
+        "id": "continuous-pentesting",
+        "source_recipe": "source/agents/continuous-pentesting/recipe.yaml"
+      },
+      {
+        "bundles": 1,
+        "host": "gemini",
         "id": "dependency-reviewer",
         "source_recipe": "source/agents/dependency-reviewer/recipe.yaml"
       },
@@ -268,6 +286,12 @@
         "host": "portable",
         "id": "configuration-automation",
         "source_recipe": "source/agents/configuration-automation/recipe.yaml"
+      },
+      {
+        "bundles": 1,
+        "host": "portable",
+        "id": "continuous-pentesting",
+        "source_recipe": "source/agents/continuous-pentesting/recipe.yaml"
       },
       {
         "bundles": 1,
@@ -328,6 +352,7 @@
           "ai-sast-remediation",
           "cicd-posture",
           "configuration-automation",
+          "continuous-pentesting",
           "dependency-reviewer",
           "findings-browser",
           "malware-responder",
@@ -339,7 +364,7 @@
         ],
         "name": "endor-labs-agent-kit",
         "path": "plugins/antigravity/endor-labs-agent-kit",
-        "version": "2.2.4"
+        "version": "2.4.0"
       },
       {
         "distribution_channel": "repository",
@@ -348,6 +373,7 @@
           "ai-sast-remediation",
           "cicd-posture",
           "configuration-automation",
+          "continuous-pentesting",
           "dependency-reviewer",
           "findings-browser",
           "malware-responder",
@@ -368,6 +394,7 @@
           "ai-sast-remediation",
           "cicd-posture",
           "configuration-automation",
+          "continuous-pentesting",
           "dependency-reviewer",
           "findings-browser",
           "malware-responder",
@@ -379,7 +406,7 @@
         ],
         "name": "endor-labs-agent-kit",
         "path": "plugins/claude/endor-labs-agent-kit",
-        "version": "2.2.4"
+        "version": "2.4.0"
       },
       {
         "distribution_channel": "official-directory",
@@ -399,7 +426,7 @@
         ],
         "name": "endor-labs-agent-kit",
         "path": "plugins/codex-directory/endor-labs-agent-kit",
-        "version": "2.2.4"
+        "version": "2.4.0"
       },
       {
         "distribution_channel": "repository",
@@ -408,6 +435,7 @@
           "ai-sast-remediation",
           "cicd-posture",
           "configuration-automation",
+          "continuous-pentesting",
           "dependency-reviewer",
           "findings-browser",
           "malware-responder",
@@ -419,7 +447,7 @@
         ],
         "name": "endor-labs-agent-kit",
         "path": "plugins/codex/endor-labs-agent-kit",
-        "version": "2.2.4"
+        "version": "2.4.0"
       },
       {
         "distribution_channel": "repository",
@@ -428,6 +456,7 @@
           "ai-sast-remediation",
           "cicd-posture",
           "configuration-automation",
+          "continuous-pentesting",
           "dependency-reviewer",
           "findings-browser",
           "malware-responder",
@@ -439,7 +468,7 @@
         ],
         "name": "endorlabs",
         "path": ".",
-        "version": "2.2.4"
+        "version": "2.4.0"
       },
       {
         "distribution_channel": "repository",
@@ -448,6 +477,7 @@
           "ai-sast-remediation",
           "cicd-posture",
           "configuration-automation",
+          "continuous-pentesting",
           "dependency-reviewer",
           "findings-browser",
           "malware-responder",
@@ -459,7 +489,7 @@
         ],
         "name": "endor-labs-agent-kit-cursor-sdk",
         "path": "cursor-sdk",
-        "version": "2.2.4"
+        "version": "2.4.0"
       },
       {
         "distribution_channel": "repository",
@@ -467,7 +497,7 @@
         "included_agents": [],
         "name": "endor-labs",
         "path": "plugins/devin/endor-labs",
-        "version": "2.2.4"
+        "version": "2.4.0"
       },
       {
         "distribution_channel": "repository",
@@ -476,6 +506,7 @@
           "ai-sast-remediation",
           "cicd-posture",
           "configuration-automation",
+          "continuous-pentesting",
           "dependency-reviewer",
           "findings-browser",
           "malware-responder",
@@ -487,7 +518,7 @@
         ],
         "name": "endor-labs-agent-kit",
         "path": "plugins/gemini/endor-labs-agent-kit",
-        "version": "2.2.4"
+        "version": "2.4.0"
       }
     ]
   },
@@ -495,7 +526,7 @@
   "subject": [
     {
       "digest": {
-        "sha256": "ec70fe389e6102bddb62926fa43fe36f02f2c871d5aff0438b537b58a6a72979"
+        "sha256": "f5b4ad50031f49646d1903fd25c92e2b2b3c22d46d8245ccca444acf536bde64"
       },
       "name": "manifest.json"
     }

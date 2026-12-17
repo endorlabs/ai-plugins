@@ -5,7 +5,7 @@
 Version: `1.2.0`
 
 This generated Claude Code plugin package includes Endor Labs setup
-support and the 11 canonical Claude Code workflow agents generated from source recipes in the
+support and the 12 canonical Claude Code workflow agents generated from source recipes in the
 Endor Labs Agent Kit repository.
 Task-profile projections remain available in `claude-code/<agent>/` for
 advanced manual invocation; they are intentionally not separate public
@@ -105,6 +105,7 @@ package managers.
 | AI SAST Remediation | `ai-sast-remediation` | mutating, approval-gated |
 | CI/CD And Supply Chain Posture | `cicd-posture` | read-only |
 | Configuration Automation | `configuration-automation` | read-only |
+| Continuous Pentesting | `continuous-pentesting` | read-only |
 | Dependency Reviewer | `dependency-reviewer` | read-only |
 | Findings Browser | `findings-browser` | read-only |
 | Malware Responder | `malware-responder` | read-only |

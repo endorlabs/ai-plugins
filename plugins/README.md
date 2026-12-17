@@ -36,7 +36,7 @@ Current generated package slices:
   public marketplace metadata under `../.agents/plugins/marketplace.json`,
   and local validation metadata under `codex/.agents/plugins/marketplace.json`.
 - `codex-directory/endor-labs-agent-kit/`: Universal Plugins Directory
-  skills-only package with 11 canonical workflow skills, one setup skill,
+  skills-only package with 12 canonical workflow skills, one setup skill,
   and skill-local runtime helpers. It excludes installers, custom
   agents, hooks, MCP/apps, and model pins.
 - `claude/endor-labs-agent-kit/`: Claude Code plugin package with setup skill,
@@ -53,9 +53,6 @@ Current generated package slices:
 - `antigravity/endor-labs-agent-kit/`: Antigravity CLI plugin package with
   setup skill, Antigravity workflow skills, subagents, minimal assets, and
   a root `plugin.json` validated with `agy plugin validate`.
-- `devin/endor-labs/`: Devin Marketplace MCP package with env-only
-  `endor-cli-tools` stdio launch and Knowledge skills for SAST, SCA, and
-  secrets. Authored under `source/plugin-support/devin/`.
 
 In the Agent Kit source repo, the Cursor package is generated at repository root as `.cursor-plugin/`,
 root `agents/`, root `skills/`, root advisory `hooks/`, and `assets/logo.png`
